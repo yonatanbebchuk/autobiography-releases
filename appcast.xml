@@ -4,6 +4,16 @@
         <title>Autobiography</title>
         <item>
             <title>0.1</title>
+            <pubDate>Thu, 24 Dec 2026 08:12:20 -0500</pubDate>
+            <link>https://github.com/yonatanbebchuk/autobiography-releases</link>
+            <sparkle:channel>dev</sparkle:channel>
+            <sparkle:version>62</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/yonatanbebchuk/autobiography-releases/releases/download/mac-0.1-62/Autobiography-0.1-62.zip" length="28297927" type="application/octet-stream" sparkle:edSignature="gD7TPsiS1ZoEO9jMqD4COadsUeazAYRhmEnnkA8FASeqKWhlXRPfvhE2YRTjk+H4s6l0K4r/v94xEOUad43YDA=="/>
+        </item>
+        <item>
+            <title>0.1</title>
             <pubDate>Thu, 24 Dec 2026 07:56:57 -0500</pubDate>
             <link>https://github.com/yonatanbebchuk/autobiography-releases</link>
             <sparkle:channel>dev</sparkle:channel>
